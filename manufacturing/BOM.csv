@@ -1,0 +1,4 @@
+Item,Part_Name,Material_Spec,Qty,Manufacturing_Process
+1,NEMA-17 Gusseted L-Bracket,Al 6061-T6 / St37 (4.0mm),1,CNC / 3D Print / Sheet Bend
+2,ISO 4762 M3x10 Socket Screw + Washer,Class 8.8 Zinc Steel,4,Standard Fastener
+3,ISO 4762 M5x14 Frame Bolt + T-Nut,Class 8.8 Zinc Steel,2,Standard Fastener
